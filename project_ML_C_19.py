@@ -11,10 +11,10 @@ from sklearn.cluster import KMeans
 from sklearn.decomposition import PCA
 from sklearn.metrics import silhouette_score
 
-
+import math
 
 # Load data
-data = pd.read_csv("C:\\Users\\Ahmad\\Desktop\\data_set\\covid19_two_classes_sensor_data.csv")
+data = pd.read_csv("covid19_two_classes_sensor_data.csv")
 
 # Handle missing values and outliers
 # data.dropna(inplace=True)
